@@ -1,44 +1,167 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Raihan Hossain | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+
+        .section h2 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+            border-left: 4px solid #38bdf8;
+            padding-left: 10px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            background: rgba(255,255,255,0.05);
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            transform: translateX(8px);
+            background: rgba(56,189,248,0.15);
+        }
+
+        .contact a {
+            color: #7dd3fc;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .container {
+                padding: 25px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <h1>Raihan Hossain</h1>
+    <div class="container">
 
-    <p>I am a student of University of Rajshahi.</p>
+        <div class="hero">
+            <h1>Raihan Hossain</h1>
+            <p>Computer Science & Engineering Student | University of Rajshahi</p>
+        </div>
 
-    <h2>Education</h2>
-    <ul>
-        <li>
-            <b>College:</b> Al-Amin Academy College
-        </li>
-        <li>
-            <b>University:</b> University of Rajshahi <br>
-            <i>BSc in Computer Science and Engineering</i>
-        </li>
-    </ul>
+        <div class="section">
+            <h2>About Me</h2>
+            <p>
+                I am a student at the University of Rajshahi pursuing a BSc in
+                Computer Science and Engineering. I am passionate about web
+                development and continuously learning new technologies.
+            </p>
+        </div>
 
-    <hr>
+        <div class="section">
+            <h2>Education</h2>
+            <ul>
+                <li>
+                    <strong>College:</strong> Al-Amin Academy College
+                </li>
+                <li>
+                    <strong>University:</strong> University of Rajshahi <br>
+                    <em>BSc in Computer Science and Engineering</em>
+                </li>
+            </ul>
+        </div>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>HTML</li>
-    </ul>
+        <div class="section">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Responsive Web Design</li>
+            </ul>
+        </div>
 
-    <hr>
+        <div class="section contact">
+            <h2>Contact</h2>
+            <ul>
+                <li>
+                    <strong>Email:</strong>
+                    <a href="mailto:s2411176128@ru.ac.bd">
+                        s2411176128@ru.ac.bd
+                    </a>
+                </li>
+            </ul>
+        </div>
 
-    <h2>Contact</h2>
-    <ul>
-        <li><b>Email:</b>s2411176128@ru.ac.bd</li>
-    </ul>
+        <footer>
+            © 2026 Raihan Hossain | Portfolio
+        </footer>
 
-    <hr>
+    </div>
 
 </body>
 </html>
